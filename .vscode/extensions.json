@@ -1,0 +1,21 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "ms-toolsai.jupyter",
+    "ms-toolsai.datawrangler",
+    "charliermarsh.ruff",
+    "eamodio.gitlens",
+    "usernamehw.errorlens",
+    "rangav.vscode-thunder-client",
+    "ms-azuretools.vscode-docker",
+    "ckolkman.vscode-postgres",
+    "alexcvzz.vscode-sqlite",
+    "mechatroner.rainbow-csv",
+    "tomoki1207.pdf",
+    "tamasfe.even-better-toml",
+    "redhat.vscode-yaml",
+    "pkief.material-icon-theme"
+  ]
+}
