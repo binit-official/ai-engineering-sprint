@@ -1,0 +1,36 @@
+[project]
+name = "ai-engineering-sprint"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Binit Kuanar", email = "126007325+binit-official@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ai-engineering-sprint = "ai_engineering_sprint:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
