@@ -1,0 +1,4 @@
+model,accuracy,latency
+Gemini,95,1.2
+Qwen,92,1.8
+Llama,85,2.5

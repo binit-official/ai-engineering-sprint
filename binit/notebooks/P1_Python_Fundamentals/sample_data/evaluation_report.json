@@ -1,0 +1,17 @@
+{
+    "total_models": 3,
+    "selected_count": 2,
+    "average_accuracy": 90.66666666666667,
+    "selected_models": [
+        {
+            "model": "Gemini",
+            "accuracy": 95.0,
+            "latency": 1.2
+        },
+        {
+            "model": "Qwen",
+            "accuracy": 92.0,
+            "latency": 1.8
+        }
+    ]
+}
